@@ -1,0 +1,15 @@
+Matriz 5x5:
+
+Média: 43.76
+Mediana: 46.00
+Máximo: 96.00
+Mínimo: 2.00
+
+-----------------------------
+
+Matriz 3x3:
+
+Média: 52.00
+Mediana: 57.00
+Máximo: 96.00
+Mínimo: 21.00
