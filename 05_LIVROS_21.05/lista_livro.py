@@ -1,3 +1,5 @@
+# INTEGRANTES: IGOR CRUZ E GUILHERME SANTOS
+
 import pandas as pd
 import streamlit as st
 import os
